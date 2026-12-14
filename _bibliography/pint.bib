@@ -9323,6 +9323,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2026},
 }
 
+@unpublished{VargasEtAl2026,
+	abstract = {Parallel in Time (PinT) methods promise to enable simulations at extreme scale for systems where spatial parallelism has become saturated and sequential time stepping is a bottleneck. However, established PinT algorithms fail when applied to systems with chaotic dynamics. We identify a mechanism for the breakdown of a simple parallel domain-decomposition in time under chaotic dynamics, and propose Local Shadowing Relaxation (LSR), a new PinT relaxation based on shadowing that circumvents this breakdown. Rather than propagating a fixed initial condition forward in time in each local time interval, LSR finds a nearby solution, or shadow, that satisfies the physics of the problem while not diverging too far from the current solution guess. Thus replacing local initial value problems with local shadowing problems. We provide analytical evidence that LSR converges, with local linear convergence to the least squares shadow at a rate independent of the length of the simulation. We then demonstrate numerically that a solver based on multigrid in time using LSR as a smoother can produce high fidelity trajectories of the three-dimensional Lorenz system with nearly optimal PinT scaling from an inaccurate or even completely random initial guess.},
+	author = {David A. Vargas and Patrick Blonigan and Eric C. Cyr and Robert D. Falgout and Stefanie Günther and Jacob B. Schroder},
+	howpublished = {arXiv:2612.06547v1 [math.NA]},
+	title = {Parallel-in-Time Relaxation for Chaotic Systems with Timescale-Independent Convergence},
+	url = {https://arxiv.org/abs/2612.06547v1},
+	year = {2026},
+}
+
 @article{WangEtAl2026,
 	author = {Wang, Sihao and Cao, Hui and Ma, Ruolong},
 	doi = {10.3390/app16031161},
@@ -9438,6 +9447,21 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	series = {SCA/HPCAsia 2026},
 	title = {Enhancing Stability and Optimizing Implementation of Mixed-Precision Block epsilon-Circulant Preconditioned Solvers for Parallelization-in-Time},
 	url = {http://dx.doi.org/10.1145/3773656.3773679},
+	year = {2026},
+}
+
+@article{YodaEtAl2026b,
+	author = {Yoda, Ryo and Bolten, Matthias},
+	doi = {10.1137/25m1756739},
+	issn = {1095-7197},
+	journal = {SIAM Journal on Scientific Computing},
+	month = {Dec},
+	number = {6},
+	pages = {B1163–B1190},
+	publisher = {Society for Industrial & Applied Mathematics (SIAM)},
+	title = {Parallel Implementation of Block \({\epsilon}\)-Circulant Preconditioners for Linear Time-Dependent PDEs},
+	url = {http://dx.doi.org/10.1137/25M1756739},
+	volume = {48},
 	year = {2026},
 }
 
