@@ -8060,15 +8060,6 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2025},
 }
 
-@unpublished{IacobEtAl2025,
-	abstract = {In this article, we introduce a novel parallel-in-time solver for nonlinear ordinary differential equations (ODEs). We state the numerical solution of an ODE as a root-finding problem that we solve using Newton's method. The affine recursive operations arising in Newton's step are parallelized in time by using parallel prefix sums, that is, parallel scan operations, which leads to a logarithmic span complexity. This yields an improved runtime compared to the previously proposed Parareal method. We demonstrate the computational advantage through numerical simulations of various systems of ODEs.},
-	author = {Casian Iacob and Hassan Razavi and Simo Särkkä},
-	howpublished = {arXiv:2511.01465v1 [math.NA]},
-	title = {A parallel-in-time Newton's method-based ODE solver},
-	url = {http://arxiv.org/abs/2511.01465v1},
-	year = {2025},
-}
-
 @inproceedings{IbrahimEtAl2025,
 	author = {Ibrahim, Abdul Qadir and Götschel, Sebastian and Ruprecht, Daniel},
 	booktitle = {Proceedings of the Platform for Advanced Scientific Computing Conference},
@@ -8243,15 +8234,6 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2025},
 }
 
-@unpublished{PaudelEtAl2025,
-	abstract = {As has been shown in our previous work, the parallel-in-time direct inverse (ParaDIn) method introduced by Yamaleev and Paudel in (arXiv: 2406.00878v1, 2024) imposes some constraint on the maximum number of time levels, $N_t$, that can be integrated in parallel. To circumvent this problem and further increase the speedup, we combine the ParaDIn method with the Parareal algorithm to efficiently parallelize the first-order time derivative term in nonlinear partial differential equations discretized by the method of lines. The main idea of the proposed approach is to use a block-Jacobi preconditioner, so that each block is solved by using the ParaDIn method. To accelerate the convergence of Jacobi iterations, we use the Parareal method which can be interpreted as a two-level multigrid method in time. In contrast to the conventional Parareal algorithm whose coarse grid correction step is performed sequentially, both the coarse- and fine-grid propagators in the proposed approach are implemented in parallel by using the ParaDIn method, thus significantly increasing the parallel performance of the combined algorithm. Numerical results show that the new combined ParaDIn-Parareal method provides the speedup of up to 124 on 480 computing cores as compared with the sequential first-order implicit backward difference (BDF1) scheme for the 2-D nonlinear heat and Burgers equations with both smooth and discontinuous solutions.},
-	author = {Subhash Paudel and Nail K. Yamaleev},
-	howpublished = {arXiv:2506.10820v1 [math.NA]},
-	title = {A Combined Parallel-in-time Direct Inverse (ParaDIn)-Parareal Method for Nonlinear Differential Equations},
-	url = {http://arxiv.org/abs/2506.10820v1},
-	year = {2025},
-}
-
 @article{PeterssonEtAl2025,
 	author = {Petersson, N. Anders and Günther, Stefanie and Chung, Seung Whan},
 	doi = {10.1016/j.jcp.2024.113712},
@@ -8295,15 +8277,6 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	howpublished = {arXiv:2512.13319v1 [cs.DC]},
 	title = {Temporal parallelisation of continuous-time maximum-a-posteriori trajectory estimation},
 	url = {https://arxiv.org/abs/2512.13319v1},
-	year = {2025},
-}
-
-@unpublished{RoseEtAl2025,
-	abstract = {In the quest for highest performance in scientific computing, we present a novel framework that relies on high-bandwidth communication between GPUs in a compute cluster. The framework offers linear scaling of performance for explicit algorithms that is only limited by the size of the dataset and the number of GPUs. Slices of the dataset propagate in a ring of processes (GPUs) from one GPU, where they are processed, to the next, which results in a parallel-in-time parallelization. The user of the framework has to write GPU kernels that implement the algorithm and provide slices of the dataset. Knowledge about the underlying parallelization strategy is not required because the communication between processes is carried out by the framework. As a case study, molecular dynamics simulation based on the Lennard-Jones potential is implemented to measure the performance for a homogeneous fluid. Single node performance and strong scaling behavior of this framework is compared to LAMMPS, which is outperformed in the strong scaling case.},
-	author = {Martin Rose and Simon Homes and Lukas Ramsperger and Jose Gracia and Christoph Niethammer and Jadran Vrabec},
-	howpublished = {arXiv:2507.11289 [cs.DC]},
-	title = {Cyclic Data Streaming on GPUs for Short Range Stencils Applied to Molecular Dynamics},
-	url = {http://arxiv.org/abs/2507.11289},
 	year = {2025},
 }
 
@@ -8940,6 +8913,21 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2026},
 }
 
+@article{IacobEtAl2026,
+	author = {Iacob, Casian and Razavi, Hassan and Särkkä, Simo},
+	doi = {10.1137/25m1817418},
+	issn = {1095-7197},
+	journal = {SIAM Journal on Scientific Computing},
+	month = {Oct},
+	number = {5},
+	pages = {A3135–A3155},
+	publisher = {Society for Industrial & Applied Mathematics (SIAM)},
+	title = {A Parallel-in-Time Newton’s Method-Based ODE Solver},
+	url = {http://dx.doi.org/10.1137/25m1817418},
+	volume = {48},
+	year = {2026},
+}
+
 @inproceedings{InalaEtAl2026,
 	author = {Inala, Yashaswini and Matavalam, Amarsagar Reddy Ramapuram},
 	booktitle = {2026 58th North American Power Symposium (NAPS)},
@@ -9197,6 +9185,19 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	howpublished = {arXiv:2611.05576v1 [math.NA]},
 	title = {A First Closed-Form Robin Parameter for Optimized Schwarz Waveform Relaxation as a Function of Iteration Count, Overlap, and Time Window Length},
 	url = {https://arxiv.org/abs/2611.05576v1},
+	year = {2026},
+}
+
+@inbook{RoseEtAl2026,
+	author = {Rose, Martin and Homes, Simon and Ramsperger, Lukas and Gracia, Jose and Niethammer, Christoph and Vrabec, Jadran},
+	booktitle = {Euro-Par 2025: Parallel Processing Workshops},
+	doi = {10.1007/978-3-032-19144-1_5},
+	isbn = {9783032191441},
+	issn = {1611-3349},
+	pages = {57–68},
+	publisher = {Springer Nature Switzerland},
+	title = {Cyclic Data Streaming on GPUs for Short Range Stencils Applied to Molecular Dynamics},
+	url = {http://dx.doi.org/10.1007/978-3-032-19144-1_5},
 	year = {2026},
 }
 
@@ -9530,12 +9531,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2026},
 }
 
-@unpublished{ZouEtAl2026,
-	abstract = {Real-time trajectory optimization for nonlinear constrained autonomous systems is critical and typically performed by CPU-based sequential solvers. Specifically, reliance on global sparse linear algebra or the serial nature of dynamic programming algorithms restricts the utilization of massively parallel computing architectures like GPUs. To bridge this gap, we introduce a fully GPU-native trajectory optimization framework that combines sequential convex programming with a consensus-based alternating direction method of multipliers. By applying a temporal splitting strategy, our algorithm decouples the optimization horizon into independent, per-node subproblems that execute massively in parallel. The entire process runs fully on the GPU, eliminating costly memory transfers and large-scale sparse factorizations. This architecture naturally scales to multi-trajectory optimization. We validate the solver on a quadrotor agile flight task and a Mars powered descent problem using an on-board edge computing platform. Benchmarks reveal a sustained 4x throughput speedup and a 51% reduction in energy consumption over a heavily optimized 12-core CPU baseline. Crucially, the framework saturates the hardware, maintaining over 96% active GPU utilization to achieve planning rates exceeding 100 Hz. Furthermore, we demonstrate the solver's extensibility to robust Model Predictive Control by jointly optimizing dynamically coupled scenarios under stochastic disturbances, enabling scalable and safe autonomy.},
-	author = {Yilin Zou and Zhong Zhang and Maxime Robic and Fanghua Jiang},
-	howpublished = {arXiv:2603.10711v2 [cs.RO]},
+@inproceedings{ZouEtAl2026,
+	author = {Zou, Yilin and Zhang, Zhong and Robic, Maxime and Jiang, Fanghua},
+	booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+	doi = {10.1109/iros61738.2026.11777080},
+	month = {Sept},
+	pages = {11794-11801},
+	publisher = {IEEE},
 	title = {Parallel-in-Time Nonlinear Optimal Control via GPU-native Sequential Convex Programming},
-	url = {https://arxiv.org/abs/2603.10711v2},
+	url = {http://dx.doi.org/10.1109/iros61738.2026.11777080},
 	year = {2026},
 }
 
@@ -9550,5 +9554,19 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	title = {Exp-ParaDiag: Time-parallel exponential integrators for parabolic PDEs},
 	url = {http://dx.doi.org/10.1016/j.cam.2026.117985},
 	volume = {490},
+	year = {2027},
+}
+
+@article{PaudelEtAl2027,
+	author = {Paudel, Subhash and Yamaleev, Nail K.},
+	doi = {10.1016/j.cam.2026.118371},
+	issn = {0377-0427},
+	journal = {Journal of Computational and Applied Mathematics},
+	month = {May},
+	pages = {118371},
+	publisher = {Elsevier BV},
+	title = {A combined parallel-in-time direct inverse (ParaDIn)â€“ Parareal method for nonlinear differential equations},
+	url = {http://dx.doi.org/10.1016/j.cam.2026.118371},
+	volume = {496},
 	year = {2027},
 }
