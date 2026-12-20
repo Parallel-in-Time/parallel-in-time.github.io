@@ -9110,6 +9110,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2026},
 }
 
+@unpublished{LinEtAl2026c,
+	abstract = {In this work, we present a unified theoretical framework for constructing block $α$-circulant preconditioners for the efficient solution of general block lower triangular Toeplitz systems. Such systems frequently arise in the discretization of partial differential equations, particularly in diagonalization-based parallel-in-time methods. Crucially, our framework and associated convergence analysis are developed specifically for the generalized minimal residual (GMRES) method. Unlike previous studies, which establish convergence results on a case-by-case basis, we provide a systematic approach for determining the appropriate choice of $α$ to ensure mesh-size-independent convergence of preconditioned GMRES for a broad class of block Toeplitz systems. To illustrate the results, we consider two applications---time-fractional diffusion equations and evolutionary advection-diffusion equations---and derive the corresponding choices of $α$. Numerical experiments validate our theoretical findings, demonstrating that the proposed preconditioners significantly accelerate GMRES convergence and lead to computationally efficient solvers.},
+	author = {Xue-lei Lin and Congcong Li and Sean Y. Hon},
+	howpublished = {arXiv:2612.23872v1 [math.NA]},
+	title = {On the GMRES convergence theory of block $α$-circulant preconditioners for ParaDiag solvers with applications to evolutionary PDEs},
+	url = {https://arxiv.org/abs/2612.23872v1},
+	year = {2026},
+}
+
 @article{Liu2026,
 	author = {Liu, Weifan},
 	doi = {10.1016/j.cpc.2026.110416},
@@ -9120,6 +9129,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	publisher = {Elsevier BV},
 	title = {A parallel-in-time method based on the Parareal algorithm and High-Order Dynamic Mode Decomposition with applications to fluid simulations},
 	url = {http://dx.doi.org/10.1016/j.cpc.2026.110416},
+	year = {2026},
+}
+
+@unpublished{LiuEtAl2026,
+	abstract = {Efficiently simulating ice sheet dynamics on modern computational systems is essential for projecting the response of ice sheets to climate forcing and the resulting contributions to sea level change. On modern computational systems, this demands high levels of parallelism to fully exploit modern architectures. Traditionally, time-dependent simulations like ice sheet models achieve parallelism entirely by distributing the spatial domain, while remaining serial in time, as solutions are marched forward. We present PFASST-BISICLES, which combines the Parallel Full Approximation Scheme in Space and Time (PFASST) with BISICLES ice sheet model to integrate multiple timesteps concurrently. We evaluate numerical agreement and parallel performance using a fully grounded sinusoidal ice stream with adaptive mesh refinement and the MISMIP+ marine ice-sheet benchmark. For the sinusoidal stream, PFASST-BISICLES produces temporal errors approximately an order of magnitude smaller than forward Euler at the same timestep, although both methods exhibit approximately first-order convergence. Spatial scaling levels off near 16 processors, while temporal parallelism provides further acceleration, with nearly linear speedup through approximately 16 temporal processors. In MISMIP+, PFASST-BISICLES reproduces the main thickness and velocity patterns after glacier evolution of 50 years, with the largest differences concentrated near the grounding zone. Increasing the temporal processor count from one to four, with four spatial processors fixed, reduces runtime from 33.8 to 10.5 hours. These results demonstrate that temporal parallelism can complement spatial decomposition in ice-sheet modeling, reducing time to solution while maintaining agreement in the main simulated features.},
+	author = {Weijia Emma Liu and Hans Johansen and Daniel F. Martin},
+	howpublished = {arXiv:2611.28434v1 [physics.geo-ph]},
+	title = {PFASST-BISICLES: A Parallel-in-Time Ice Sheet Model},
+	url = {https://arxiv.org/abs/2611.28434v1},
 	year = {2026},
 }
 
