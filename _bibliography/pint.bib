@@ -9084,6 +9084,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	year = {2026},
 }
 
+@unpublished{LiangEtAl2026b,
+	abstract = {In this paper, we propose Neural Time-Spectral Compensation (NeuralTSC), a hybrid Schur-residual preconditioner for parallel-in-time integration of dispersive wave equations. As the multiscale parameter $\varepsilon$ decreases from the relativistic regime ($\varepsilon\to1$) to the nonrelativistic limit ($\varepsilon\to0$), the carrier frequencies scale as $\mathcal{O}(\varepsilon^{-2})$. At a fixed time step, classical integrators can lose accuracy as $\varepsilon$ decreases, particularly when the step is comparable to the oscillation period. Pure neural operators struggle to resolve rapid carriers and stall at their approximation floor. Exploiting this separation of scales, NeuralTSC delegates the fast carriers and commuting unitary dynamics to numerical propagation, while a neural operator compensates the remaining slowly varying phase and envelope defects in demodulated parameters without modifying the fine discrete equations. Our framework comprises two complementary realizations: Schur-residual correction between successive sweeps, and coarse-propagator compensation, which embeds the learned correction directly into the coarse propagator. We derive the exact singular spectrum of the Schur Jacobian for a causal unitary model and establish sufficient conditions for local contraction of a reduced-inverse preconditioner. Numerical experiments across five wave equations demonstrate robust generalization to out-of-distribution data and varying problem resolutions, and validate substantial reductions in iteration counts and wall-clock time relative to classical splitting methods, sequential uniformly accurate integrators, and classical Parareal in stiff oscillatory regimes, while fourth-order splitting remains competitive for weak oscillations.},
+	author = {Zhangyong Liang and Huanhuan Gao},
+	howpublished = {arXiv:2612.34668v1 [cs.LG]},
+	title = {Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes},
+	url = {https://arxiv.org/abs/2612.34668v1},
+	year = {2026},
+}
+
 @unpublished{LiEtAl2026,
 	author = {Li, Guanglian and Lin, Qingle and Zhang, Kai and Zhou, Zhi},
 	copyright = {arXiv.org perpetual, non-exclusive license},
@@ -9131,6 +9140,15 @@ Our proof only relies on  the stability of the time-integrator and the estimate 
 	howpublished = {arXiv:2612.23872v1 [math.NA]},
 	title = {On the GMRES convergence theory of block $α$-circulant preconditioners for ParaDiag solvers with applications to evolutionary PDEs},
 	url = {https://arxiv.org/abs/2612.23872v1},
+	year = {2026},
+}
+
+@unpublished{LinEtAl2026d,
+	abstract = {Parareal is widely used for parallel-in-time integration of evolution equations, but it can converge slowly or become unstable for nonlinear dispersive equations. Designing inexpensive coarse propagators that ensure rapid convergence is particularly challenging for solutions with limited spatial regularity. We propose and analyze a randomized time-splitting parareal method for nonlinear Schrödinger equations on $\mathbb{T}^d$, $d\in\{1,2,3\}$, with a broad class of nonlinearities of the form $f(|u|^2)u$. The coarse propagator uses Monte Carlo randomized Lie splitting (MC-rLie). Assuming an exact fine propagator, we prove convergence under $H^2$ spatial regularity, with no additional regularity required as the iteration proceeds. Let $\boldsymbolτ$ be the coarse time-step size. For $M\sim\boldsymbolτ^{-1}$ samples, the spatial $L^2$ error, maximized over the coarse time nodes, is $O(\boldsymbolτ^{2+kα})$ in the $p$-th mean for every fixed $2\leq p<\infty$ and iteration index $k$. Here $α=\min\{1,(4-d/2)σ\}$, where $σ\in(1/4,1/2]$ characterizes the admissible singularity of the derivatives of $f$ at the origin. The initial coarse approximation is second-order accurate, and each correction improves the error bound by a factor of $\boldsymbolτ^α$. For $σ\in[2/5,1/2]$, the bound is $O(\boldsymbolτ^{2+k})$ in all three dimensions. The proof uses martingale estimates to exploit cancellation of centered sampling errors. Since the sample size scales with the number of coarse time intervals, processors used for parallel fine propagation can be reused to evaluate samples in parallel during the sequential coarse correction. Numerical experiments with cubic, fractional-power, and exponential nonlinearities support the theoretical estimates and show faster convergence than with several conventional coarse propagators.},
+	author = {Qingle Lin and Zhi Zhou},
+	howpublished = {arXiv:2612.33870v1 [math.NA]},
+	title = {Randomized Time-Splitting Parareal Method for Nonlinear Schrödinger Equations},
+	url = {https://arxiv.org/abs/2612.33870v1},
 	year = {2026},
 }
 
