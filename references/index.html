@@ -4170,6 +4170,101 @@
     <div class="col-md-3 col-sm-12 bibtex-ref-meta hidden">
       <div class="row">
         <div class="col-md-12 ref-label label label-default">
+          LiangEtAl2026b
+        </div>
+      </div>
+    </div>
+
+    <div class="bibtex-ref-entry">
+      <span id="LiangEtAl2026b">Z. Liang and H. Gao, “Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes,” arXiv:2612.34668v1 [cs.LG], 2026 [Online]. Available at: <a href="https://arxiv.org/abs/2612.34668v1" target="_blank">https://arxiv.org/abs/2612.34668v1</a></span>
+    </div>
+
+
+    <div class="row mt-4">
+      <div class="btn-group btn-group-xs btn-group-justified" role="group">
+        <div class="btn-group btn-group-xs" role="group">
+          
+          <button class="button" data-toggle="modal" data-target="#modalLiangEtAl2026bBibtex" aria-expanded="false"
+                  aria-controls="modalLiangEtAl2026bBibtex">
+            BibTeX
+          </button>
+          
+        </div>
+        <div class="btn-group btn-group-xs" role="group">
+          
+          <button class="button" data-toggle="modal" data-target="#modalLiangEtAl2026bAbstract" aria-expanded="false"
+                  aria-controls="modalLiangEtAl2026bAbstract">
+            Abstract
+          </button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="modal" id="modalLiangEtAl2026bBibtex" tabindex="-1" role="dialog"
+    aria-labelledby="modalLiangEtAl2026bBibtexTitle" aria-hidden="true">
+    <div class="modal-background">
+      <div class="modal-card">
+        <div class="modal-content">
+          <header class="modal-card-head">
+            <div class="modal-card-head-content">
+              <div>
+                <p class="modal-card-title" id="modalLiangEtAl2026bBibtexTitle">
+                  BibTeX entry <code>LiangEtAl2026b</code>
+                </p>
+              </div>
+              <button type="button" class="delete" data-dismiss="modal" aria-label="Close"><span
+                  aria-hidden="true">&times;</span></button>
+            </div>
+          </header>
+          <section class="modal-card-body">
+            <pre class="abstract">@unpublished{LiangEtAl2026b,
+  author = {Liang, Zhangyong and Gao, Huanhuan},
+  howpublished = {arXiv:2612.34668v1 [cs.LG]},
+  title = {Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes},
+  url = {https://arxiv.org/abs/2612.34668v1},
+  year = {2026}
+}
+</pre>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  <div class="modal" id="modalLiangEtAl2026bAbstract" tabindex="-1" role="dialog"
+       aria-labelledby="modalLiangEtAl2026bAbstractTitle" aria-hidden="true">
+    <div class="modal-background">
+      <div class="modal-card">
+        <div class="modal-content">
+          <header class="modal-card-head">
+            <div class="modal-card-head-content">
+              <div>
+                <p class="modal-card-title" id="modalLiangEtAl2026bAbstractTitle">
+                  Abstract for BibTeX entry <code>LiangEtAl2026b</code>
+                </p>
+              </div>
+              <button type="button" class="delete" data-dismiss="modal" aria-label="Close"><span
+                      aria-hidden="true">&times;</span></button>
+            </div>
+          </header>
+          <section class="modal-card-body">
+            In this paper, we propose Neural Time-Spectral Compensation (NeuralTSC), a hybrid Schur-residual preconditioner for parallel-in-time integration of dispersive wave equations. As the multiscale parameter \varepsilon decreases from the relativistic regime (\varepsilon\to1) to the nonrelativistic limit (\varepsilon\to0), the carrier frequencies scale as \mathcalO(\varepsilon^-2). At a fixed time step, classical integrators can lose accuracy as \varepsilon decreases, particularly when the step is comparable to the oscillation period. Pure neural operators struggle to resolve rapid carriers and stall at their approximation floor. Exploiting this separation of scales, NeuralTSC delegates the fast carriers and commuting unitary dynamics to numerical propagation, while a neural operator compensates the remaining slowly varying phase and envelope defects in demodulated parameters without modifying the fine discrete equations. Our framework comprises two complementary realizations: Schur-residual correction between successive sweeps, and coarse-propagator compensation, which embeds the learned correction directly into the coarse propagator. We derive the exact singular spectrum of the Schur Jacobian for a causal unitary model and establish sufficient conditions for local contraction of a reduced-inverse preconditioner. Numerical experiments across five wave equations demonstrate robust generalization to out-of-distribution data and varying problem resolutions, and validate substantial reductions in iteration counts and wall-clock time relative to classical splitting methods, sequential uniformly accurate integrators, and classical Parareal in stiff oscillatory regimes, while fourth-order splitting remains competitive for weak oscillations.
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</div>
+</li>
+<li><div class="bibtex-entry-container">
+  <div>
+    <div class="col-md-3 col-sm-12 bibtex-ref-meta hidden">
+      <div class="row">
+        <div class="col-md-12 ref-label label label-default">
           LiEtAl2026
         </div>
       </div>
@@ -4591,6 +4686,101 @@
           </header>
           <section class="modal-card-body">
             In this work, we present a unified theoretical framework for constructing block α-circulant preconditioners for the efficient solution of general block lower triangular Toeplitz systems. Such systems frequently arise in the discretization of partial differential equations, particularly in diagonalization-based parallel-in-time methods. Crucially, our framework and associated convergence analysis are developed specifically for the generalized minimal residual (GMRES) method. Unlike previous studies, which establish convergence results on a case-by-case basis, we provide a systematic approach for determining the appropriate choice of α to ensure mesh-size-independent convergence of preconditioned GMRES for a broad class of block Toeplitz systems. To illustrate the results, we consider two applications—time-fractional diffusion equations and evolutionary advection-diffusion equations—and derive the corresponding choices of α. Numerical experiments validate our theoretical findings, demonstrating that the proposed preconditioners significantly accelerate GMRES convergence and lead to computationally efficient solvers.
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</div>
+</li>
+<li><div class="bibtex-entry-container">
+  <div>
+    <div class="col-md-3 col-sm-12 bibtex-ref-meta hidden">
+      <div class="row">
+        <div class="col-md-12 ref-label label label-default">
+          LinEtAl2026d
+        </div>
+      </div>
+    </div>
+
+    <div class="bibtex-ref-entry">
+      <span id="LinEtAl2026d">Q. Lin and Z. Zhou, “Randomized Time-Splitting Parareal Method for Nonlinear Schrödinger Equations,” arXiv:2612.33870v1 [math.NA], 2026 [Online]. Available at: <a href="https://arxiv.org/abs/2612.33870v1" target="_blank">https://arxiv.org/abs/2612.33870v1</a></span>
+    </div>
+
+
+    <div class="row mt-4">
+      <div class="btn-group btn-group-xs btn-group-justified" role="group">
+        <div class="btn-group btn-group-xs" role="group">
+          
+          <button class="button" data-toggle="modal" data-target="#modalLinEtAl2026dBibtex" aria-expanded="false"
+                  aria-controls="modalLinEtAl2026dBibtex">
+            BibTeX
+          </button>
+          
+        </div>
+        <div class="btn-group btn-group-xs" role="group">
+          
+          <button class="button" data-toggle="modal" data-target="#modalLinEtAl2026dAbstract" aria-expanded="false"
+                  aria-controls="modalLinEtAl2026dAbstract">
+            Abstract
+          </button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="modal" id="modalLinEtAl2026dBibtex" tabindex="-1" role="dialog"
+    aria-labelledby="modalLinEtAl2026dBibtexTitle" aria-hidden="true">
+    <div class="modal-background">
+      <div class="modal-card">
+        <div class="modal-content">
+          <header class="modal-card-head">
+            <div class="modal-card-head-content">
+              <div>
+                <p class="modal-card-title" id="modalLinEtAl2026dBibtexTitle">
+                  BibTeX entry <code>LinEtAl2026d</code>
+                </p>
+              </div>
+              <button type="button" class="delete" data-dismiss="modal" aria-label="Close"><span
+                  aria-hidden="true">&times;</span></button>
+            </div>
+          </header>
+          <section class="modal-card-body">
+            <pre class="abstract">@unpublished{LinEtAl2026d,
+  author = {Lin, Qingle and Zhou, Zhi},
+  howpublished = {arXiv:2612.33870v1 [math.NA]},
+  title = {Randomized Time-Splitting Parareal Method for Nonlinear Schrödinger Equations},
+  url = {https://arxiv.org/abs/2612.33870v1},
+  year = {2026}
+}
+</pre>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  <div class="modal" id="modalLinEtAl2026dAbstract" tabindex="-1" role="dialog"
+       aria-labelledby="modalLinEtAl2026dAbstractTitle" aria-hidden="true">
+    <div class="modal-background">
+      <div class="modal-card">
+        <div class="modal-content">
+          <header class="modal-card-head">
+            <div class="modal-card-head-content">
+              <div>
+                <p class="modal-card-title" id="modalLinEtAl2026dAbstractTitle">
+                  Abstract for BibTeX entry <code>LinEtAl2026d</code>
+                </p>
+              </div>
+              <button type="button" class="delete" data-dismiss="modal" aria-label="Close"><span
+                      aria-hidden="true">&times;</span></button>
+            </div>
+          </header>
+          <section class="modal-card-body">
+            Parareal is widely used for parallel-in-time integration of evolution equations, but it can converge slowly or become unstable for nonlinear dispersive equations. Designing inexpensive coarse propagators that ensure rapid convergence is particularly challenging for solutions with limited spatial regularity. We propose and analyze a randomized time-splitting parareal method for nonlinear Schrödinger equations on \mathbbT^d, d∈{1,2,3}, with a broad class of nonlinearities of the form f(|u|^2)u. The coarse propagator uses Monte Carlo randomized Lie splitting (MC-rLie). Assuming an exact fine propagator, we prove convergence under H^2 spatial regularity, with no additional regularity required as the iteration proceeds. Let \boldsymbolτ be the coarse time-step size. For M∼\boldsymbolτ^-1 samples, the spatial L^2 error, maximized over the coarse time nodes, is O(\boldsymbolτ^2+kα) in the p-th mean for every fixed 2≤p<∞and iteration index k. Here α=\min{1,(4-d/2)σ}, where σ∈(1/4,1/2] characterizes the admissible singularity of the derivatives of f at the origin. The initial coarse approximation is second-order accurate, and each correction improves the error bound by a factor of \boldsymbolτ^α. For σ∈[2/5,1/2], the bound is O(\boldsymbolτ^2+k) in all three dimensions. The proof uses martingale estimates to exploit cancellation of centered sampling errors. Since the sample size scales with the number of coarse time intervals, processors used for parallel fine propagation can be reused to evaluate samples in parallel during the sequential coarse correction. Numerical experiments with cubic, fractional-power, and exponential nonlinearities support the theoretical estimates and show faster convergence than with several conventional coarse propagators.
           </section>
         </div>
       </div>
